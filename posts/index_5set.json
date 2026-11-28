@@ -1,0 +1,267 @@
+{
+ "makan2v2": {
+  "slug": "makan2-v2",
+  "files": [
+   {
+    "order": 1,
+    "file": "ecf43a3599650837.jpg",
+    "src": "01.jpg"
+   },
+   {
+    "order": 2,
+    "file": "d788e84c38ebe2a8.jpg",
+    "src": "02.jpg"
+   },
+   {
+    "order": 3,
+    "file": "47e0e3d0e9dbf1d8.jpg",
+    "src": "03.jpg"
+   },
+   {
+    "order": 4,
+    "file": "3ddbbbf1fe5fdb7d.jpg",
+    "src": "04.jpg"
+   },
+   {
+    "order": 5,
+    "file": "354a4d539c630348.jpg",
+    "src": "05.jpg"
+   },
+   {
+    "order": 6,
+    "file": "2fad6000a58089d6.jpg",
+    "src": "06.jpg"
+   },
+   {
+    "order": 7,
+    "file": "d5ef9fdb4555ac27.jpg",
+    "src": "07.jpg"
+   },
+   {
+    "order": 8,
+    "file": "4e4967c38eb277af.jpg",
+    "src": "08.jpg"
+   },
+   {
+    "order": 9,
+    "file": "997cbe8e4e16b1a4.jpg",
+    "src": "09.jpg"
+   },
+   {
+    "order": 10,
+    "file": "cd7ca0649a3902a2.jpg",
+    "src": "10.jpg"
+   }
+  ]
+ },
+ "pianoma": {
+  "slug": "pianoma-v2",
+  "files": [
+   {
+    "order": 1,
+    "file": "78cf983ea9109ec4.jpg",
+    "src": "01.jpg"
+   },
+   {
+    "order": 2,
+    "file": "8d4e4ddcfe2cb4dd.jpg",
+    "src": "02.jpg"
+   },
+   {
+    "order": 3,
+    "file": "f44f6d58571e2520.jpg",
+    "src": "03.jpg"
+   },
+   {
+    "order": 4,
+    "file": "716d1628a69d2159.jpg",
+    "src": "04.jpg"
+   },
+   {
+    "order": 5,
+    "file": "afe8230e468510f9.jpg",
+    "src": "05.jpg"
+   },
+   {
+    "order": 6,
+    "file": "d690c759729d88bc.jpg",
+    "src": "06.jpg"
+   },
+   {
+    "order": 7,
+    "file": "76cfb5471b40d881.jpg",
+    "src": "07.jpg"
+   },
+   {
+    "order": 8,
+    "file": "f114eb2b981a57ee.jpg",
+    "src": "08.jpg"
+   },
+   {
+    "order": 9,
+    "file": "81b771515308fd17.jpg",
+    "src": "09.jpg"
+   }
+  ]
+ },
+ "gitarman": {
+  "slug": "gitar-man",
+  "files": [
+   {
+    "order": 1,
+    "file": "0a8df0a13a677c4c.jpg",
+    "src": "01.jpg"
+   },
+   {
+    "order": 2,
+    "file": "92a577802abcb489.jpg",
+    "src": "02.jpg"
+   },
+   {
+    "order": 3,
+    "file": "fa6a0c0cca06f56a.jpg",
+    "src": "03.jpg"
+   },
+   {
+    "order": 4,
+    "file": "dc3ce81f6c56eec9.jpg",
+    "src": "04.jpg"
+   },
+   {
+    "order": 5,
+    "file": "9616a51c6ca42cfa.jpg",
+    "src": "05.jpg"
+   },
+   {
+    "order": 6,
+    "file": "a462e8a75d76678c.jpg",
+    "src": "06.jpg"
+   },
+   {
+    "order": 7,
+    "file": "83bff10d18b9cb28.jpg",
+    "src": "07.jpg"
+   },
+   {
+    "order": 8,
+    "file": "d341483c5b0deaca.jpg",
+    "src": "08.jpg"
+   },
+   {
+    "order": 9,
+    "file": "56ee9cb29401f135.jpg",
+    "src": "09.jpg"
+   }
+  ]
+ },
+ "makanan": {
+  "slug": "makanan-v2",
+  "files": [
+   {
+    "order": 1,
+    "file": "2efbd226be935e65.jpg",
+    "src": "01.jpg"
+   },
+   {
+    "order": 2,
+    "file": "42b07cb5a2822f26.jpg",
+    "src": "02.jpg"
+   },
+   {
+    "order": 3,
+    "file": "a8649cdccefb891b.jpg",
+    "src": "03.jpg"
+   },
+   {
+    "order": 4,
+    "file": "e14ae53da8bbe932.jpg",
+    "src": "04.jpg"
+   },
+   {
+    "order": 5,
+    "file": "372c08b7e50d6901.jpg",
+    "src": "05.jpg"
+   },
+   {
+    "order": 6,
+    "file": "09441567863696be.jpg",
+    "src": "06.jpg"
+   },
+   {
+    "order": 7,
+    "file": "b5b5ba5b190b8461.jpg",
+    "src": "07.jpg"
+   },
+   {
+    "order": 8,
+    "file": "46c047c4cee9e09c.jpg",
+    "src": "08.jpg"
+   },
+   {
+    "order": 9,
+    "file": "b917a3ba9bc778ee.jpg",
+    "src": "09.jpg"
+   },
+   {
+    "order": 10,
+    "file": "09c77a26f17c1dab.jpg",
+    "src": "10.jpg"
+   }
+  ]
+ },
+ "interstellar": {
+  "slug": "interstellar",
+  "files": [
+   {
+    "order": 1,
+    "file": "482161e4abbd60e7.jpg",
+    "src": "01.jpg"
+   },
+   {
+    "order": 2,
+    "file": "b1a48f1e4875dabf.jpg",
+    "src": "02.jpg"
+   },
+   {
+    "order": 3,
+    "file": "561e1fc6e4e8d32a.jpg",
+    "src": "03.jpg"
+   },
+   {
+    "order": 4,
+    "file": "a92fedf8fb58466a.jpg",
+    "src": "04.jpg"
+   },
+   {
+    "order": 5,
+    "file": "582d37ca3195bed9.jpg",
+    "src": "05.jpg"
+   },
+   {
+    "order": 6,
+    "file": "6b3d76f45268c40f.jpg",
+    "src": "06.jpg"
+   },
+   {
+    "order": 7,
+    "file": "886d49b6e7afa645.jpg",
+    "src": "07.jpg"
+   },
+   {
+    "order": 8,
+    "file": "0be7ff01afc2686a.jpg",
+    "src": "08.jpg"
+   },
+   {
+    "order": 9,
+    "file": "40cff34f22f7b00b.jpg",
+    "src": "09.jpg"
+   },
+   {
+    "order": 10,
+    "file": "fb37c8ac8d702e15.jpg",
+    "src": "11.jpg"
+   }
+  ]
+ }
+}
