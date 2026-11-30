@@ -1209,19 +1209,5 @@
         "width": 0
       }
     ]
-  },
-  "MV01": {
-    "shortcode": "MV01",
-    "tanggal": "2026-11-28 00:00:00",
-    "caption": "",
-    "files": [
-      {
-        "file": "039901d09ef4399b.mp4",
-        "type": "video",
-        "url": "https://raw.githubusercontent.com/ZCrafters/byfan-media/main/posts/MV01/039901d09ef4399b.mp4",
-        "bytes": 17631014,
-        "width": 1080
-      }
-    ]
   }
 }
